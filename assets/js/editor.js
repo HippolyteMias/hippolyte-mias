@@ -9,7 +9,7 @@
   const blankProject = () => ({slug:'nouveau-projet',title:'Nouveau projet',client:'',category:'Documentary',type:'',year:'',status:'In development',description:'',credits:'',media:'',poster:''});
   const normalize = d => ({
     name:d.name||'Hippolyte Mias', role:d.role||'', location:d.location||'', email:d.email||'',
-    instagram:d.instagram||'', youtube:d.youtube||'', bio:d.bio||'', education:d.education||'', experience:d.experience||'',
+    instagram:d.instagram||'', youtube:d.youtube||'', linkedin:d.linkedin||'', vimeo:d.vimeo||'', bio:d.bio||'', education:d.education||'', experience:d.experience||'', distinctions:d.distinctions||'', skills:d.skills||'', additionalProjects:d.additionalProjects||'',
     projects:Array.isArray(d.projects)?d.projects:[], gallery:Array.isArray(d.gallery)?d.gallery:[]
   });
   async function init(){
