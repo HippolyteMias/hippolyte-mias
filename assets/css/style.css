@@ -371,3 +371,51 @@ body{display:flex;flex-direction:column;min-height:100vh}
 .home-projects{z-index:5!important}
 .home-preview-wrap{z-index:1!important}
 @media(max-width:700px){.home-layout:after{display:none}}
+
+
+/* FIX DEFINITIF — la zone d'accueil occupe exactement l'espace entre header et footer */
+body{min-height:100svh!important;display:flex!important;flex-direction:column!important}
+#site-header{flex:0 0 auto!important}
+#content.page:has(.home-layout){
+  display:flex!important;
+  flex:1 0 auto!important;
+  flex-direction:column!important;
+  min-height:0!important;
+  padding:0!important;
+}
+.home-layout{
+  position:relative!important;
+  display:grid!important;
+  grid-template-columns:minmax(0,44%) minmax(0,56%)!important;
+  flex:1 0 auto!important;
+  min-height:calc(100svh - 148px)!important;
+  height:auto!important;
+  isolation:isolate!important;
+}
+.home-preview-wrap{
+  position:absolute!important;
+  inset:0 0 0 44%!important;
+  width:auto!important;
+  height:auto!important;
+  min-height:0!important;
+  margin:0!important;
+}
+.home-preview{position:absolute!important;inset:0!important;height:100%!important}
+.home-layout:after{
+  content:""!important;
+  display:block!important;
+  position:absolute!important;
+  z-index:4!important;
+  left:0!important;right:0!important;bottom:0!important;
+  height:clamp(220px,32vh,380px)!important;
+  pointer-events:none!important;
+  background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.12) 28%,rgba(0,0,0,.58) 68%,#000 100%)!important;
+}
+.home-projects{position:relative!important;z-index:5!important}
+#site-footer{position:relative!important;z-index:10!important;flex:0 0 auto!important}
+@media(max-width:700px){
+  #content.page:has(.home-layout){display:block!important;flex:1 0 auto!important}
+  .home-layout{display:block!important;min-height:0!important}
+  .home-layout:after{display:none!important}
+  .home-preview-wrap{display:none!important}
+}
