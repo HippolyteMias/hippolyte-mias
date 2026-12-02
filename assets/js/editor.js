@@ -9,7 +9,7 @@
   const say = s => { status.textContent = s; };
   const blankProject = () => ({slug:'nouveau-projet',title:'Nouveau projet',client:'',category:'Documentary',type:'',year:'',status:'In development',description:'',credits:'',media:'',poster:''});
   const normalize = d => ({
-    name:d.name||'Hippolyte Mias', role:d.role||'', location:d.location||'', email:d.email||'',
+    name:d.name||'Hippolyte Mias', favicon:d.favicon||'assets/favicon.svg', role:d.role||'', location:d.location||'', email:d.email||'',
     instagram:d.instagram||'', youtube:d.youtube||'', linkedin:d.linkedin||'', vimeo:d.vimeo||'', bio:d.bio||'', education:d.education||'', experience:d.experience||'', distinctions:d.distinctions||'Médiatiks 2025 — Prix Média innovant et engagé\\nMédiatiks 2024 — Prix Coup de cœur du jury\\nEloquentia 2023 — Meilleur orateur de promotion', skills:d.skills||'Reportage de terrain\\nPhotographie documentaire\\nRéalisation vidéo\\nCaptation\\nInterview\\nEnquête journalistique\\nMontage vidéo\\nDirection de rédaction\\nRéseaux sociaux\\nProduction de contenus multimédias', additionalProjects:d.additionalProjects||'Conception et réalisation de deux expositions photographiques au lycée, autour de travaux documentaires et de regards photographiques personnels.', cvUrl:d.cvUrl||'',
     projects:Array.isArray(d.projects)?d.projects:[], gallery:Array.isArray(d.gallery)?d.gallery:[]
   });
@@ -36,7 +36,7 @@
   }
   function profile(){
     return '<h1>Profil</h1><p class="intro">Ces informations alimentent la page About et les liens du portfolio.</p>'+
-      field('name','Nom',data.name)+field('role','Fonction',data.role)+field('location','Localisation',data.location)+field('email','E-mail',data.email)+
+      field('name','Nom',data.name)+field('favicon','Icône du site (favicon)',data.favicon,false,'Chemin vers une image carrée ou un fichier .svg, .png ou .ico. Exemple : assets/mon-icone.png.')+field('role','Fonction',data.role)+field('location','Localisation',data.location)+field('email','E-mail',data.email)+
       field('instagram','Lien Instagram',data.instagram)+field('youtube','Lien YouTube',data.youtube)+field('linkedin','Lien LinkedIn',data.linkedin,false,'URL complète de ton profil LinkedIn.')+field('vimeo','Lien Vimeo',data.vimeo,false,'URL complète de ton profil Vimeo.')+field('bio','Biographie',data.bio,true)+
       field('education','Formation',data.education,true)+field('experience','Expérience',data.experience,true)+field('distinctions','Prix et distinctions',data.distinctions,true,'Une distinction par ligne.')+field('skills','Compétences',data.skills,true,'Une compétence par ligne.')+field('additionalProjects','Projets complémentaires',data.additionalProjects,true,'Expositions, réalisations ou autres projets à faire apparaître sur la page About.');
   }
