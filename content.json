@@ -27,7 +27,7 @@
       "description": "Depuis plusieurs années, je documente les mobilisations lycéennes, leurs formes d’organisation, leurs revendications et leur dimension collective. Un travail de terrain qui suit les manifestations, les blocus et les prises de parole d’une jeunesse en mouvement.",
       "credits": "Photographies, réalisation, vente — Hippolyte Mias",
       "media": "",
-      "poster": "assets/images/Capture d’écran 2026-11-26 à 17.41.04.jpg"
+      "poster": "assets/images/mobilisations-lyceennes.jpg"
     },
     {
       "slug": "mil",
@@ -40,7 +40,7 @@
       "description": "Fondé en 2023, MIL est un média indépendant lycéen. Pendant trois ans, une équipe de 14 personnes a produit articles, enquêtes, reportages photographiques, vidéos et podcasts, dont une enquête au long cours sur les représentants lycéens.",
       "credits": "Fondateur et président — Hippolyte Mias",
       "media": "",
-      "poster": "assets/images/logo_mil.jpg"
+      "poster": "assets/logo_mil.jpg"
     }
   ],
   "gallery": [
@@ -48,5 +48,6 @@
       "src": "",
       "alt": ""
     }
-  ]
+  ],
+  "portrait": "assets/my-notion-face-transparent.png"
 }
