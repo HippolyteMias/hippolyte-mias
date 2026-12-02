@@ -286,3 +286,6 @@ body{display:flex;flex-direction:column;min-height:100vh}
  .footer{justify-content:flex-start!important}
  .footer-availability{margin-left:0!important}
 }
+
+.profile-top:not(:has(.profile-portrait)){display:block!important}
+.profile-top:not(:has(.profile-portrait)) .profile-intro{max-width:780px!important}
