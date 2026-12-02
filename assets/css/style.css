@@ -365,3 +365,9 @@ body{display:flex;flex-direction:column;min-height:100vh}
 .page:has(.home-layout){padding-top:0!important;padding-bottom:0!important}
 .home-layout{min-height:calc(100svh - 76px - 65px)!important}
 @media(max-width:800px){.page:has(.home-layout){padding-top:0!important;padding-bottom:24px!important}.home-layout{min-height:0!important}}
+
+/* Fondu inférieur continu : l'image disparaît progressivement avant le footer */
+.home-layout:after{content:"";position:absolute;z-index:4;left:0;right:0;bottom:0;height:clamp(150px,24vh,280px);pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.18) 30%,rgba(0,0,0,.62) 70%,#000 100%)}
+.home-projects{z-index:5!important}
+.home-preview-wrap{z-index:1!important}
+@media(max-width:700px){.home-layout:after{display:none}}
