@@ -360,3 +360,8 @@ body{display:flex;flex-direction:column;min-height:100vh}
  .profile-links{gap:18px!important}
 }
 @media(prefers-reduced-motion:reduce){.home-preview .preview-layer{transition:none!important;transform:none!important}}
+
+/* Align the hover image exactly with the header and footer edges */
+.page:has(.home-layout){padding-top:0!important;padding-bottom:0!important}
+.home-layout{min-height:calc(100svh - 76px - 65px)!important}
+@media(max-width:800px){.page:has(.home-layout){padding-top:0!important;padding-bottom:24px!important}.home-layout{min-height:0!important}}
