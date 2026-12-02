@@ -1,15 +1,16 @@
 {
   "name": "Hippolyte Mias",
+  "favicon": "assets/my-notion-face-transparent.png",
   "role": "Journaliste multimédia · Reporter · Réalisateur",
   "location": "Paris, France",
   "email": "hippolytemias@gmail.com",
   "instagram": "https://www.instagram.com/hippo.reporter/",
   "youtube": "https://www.youtube.com/@hippo.reporter",
-  "linkedin": "https://www.linkedin.com/in/hippolyte-mias-55a9b9423/",
+  "linkedin": "www.linkedin.com/in/hippolyte-mias-55a9b9423",
   "vimeo": "https://vimeo.com/user266521200",
-  "bio": "Journaliste multimédia, reporter et réalisateur indépendant basé à Paris. Je documente l’actualité sociale et politique, les mobilisations collectives et les mouvements de jeunesse par la photographie et la vidéo.",
-  "education": "**EICAR — Paris**\nBTS Audiovisuel, option Métiers de l’image\nFormation en cours\n\n**Lycée Fénelon — Paris**\nBaccalauréat général",
-  "experience": "**Pigiste photo — StreetPress**\n2026 – Présent\n\nCouverture photographique de manifestations, de mobilisations sociales et de l’actualité politique.\n\n**Reporter indépendant — @hippo.reporter**\nSeptembre 2026 – Présent\n\nRéalisation de reportages de terrain en photographie et en vidéo, diffusés sur les réseaux sociaux. Développement d’une audience de plus de 5 000 abonnés sur Instagram et de plus de 11 millions de vues cumulées sur TikTok et Instagram en un mois.\n\nÉchanges et collaborations professionnelles avec des journalistes de médias français et internationaux : ABC News, The Guardian, Paris Match, AFP, Mediapart, StreetPress, Loopsider et France Télévisions.\n\n**Fondateur et directeur de rédaction — MIL**\n2023 – 2026\n\nCréation et développement d’un média indépendant consacré à l’information lycéenne. Coordination d’une rédaction de 14 personnes et supervision de productions journalistiques en photographie, vidéo, podcast et presse écrite.\n\nDirection d’une enquête de trois ans consacrée aux organisations de représentants lycéens.\n\n**Réalisateur vidéo — Projets indépendants**\n2025 – Présent\n\nRéalisation de vidéos et d’aftermovies dans les univers du rap et de la musique électronique. Captation et mise en images de performances artistiques.",
+  "bio": "Journaliste multimédia, reporter et réalisateur indépendant basé à Paris, je documente l’actualité sociale et politique à travers la photographie et la vidéo.\n\nMon travail s’intéresse particulièrement aux mobilisations collectives, aux mouvements de jeunesse et aux luttes sociales. Je privilégie le reportage de terrain, la rencontre et le témoignage pour raconter les événements au plus près de celles et ceux qui les vivent.\n\nEn parallèle de mon activité de reporter, je développe des projets documentaires et audiovisuels, de la réalisation de performances artistiques aux enquêtes de long cours en passants par les portraits intimistes.\n\nJe suis actuellement étudiant en BTS Audiovisuel, option Métiers de l’image, à l’EICAR Paris.",
+  "education": "EICAR — Paris\nBTS Audiovisuel, option Métiers de l’image\nFormation en cours\n\nLycée Fénelon — Paris\nBaccalauréat général",
+  "experience": "Pigiste photo — StreetPress\n2026 – Présent\n\nCouverture photographique de manifestations, de mobilisations sociales et de l’actualité politique.\n\nReporter indépendant — @hippo.reporter\nSeptembre 2026 – Présent\n\nRéalisation de reportages de terrain en photographie et en vidéo, diffusés sur les réseaux sociaux. Développement d’une audience de plus de 5 000 abonnés sur Instagram et de plus de 11 millions de vues cumulées sur TikTok et Instagram en un mois.\n\nÉchanges et collaborations professionnelles avec des journalistes de médias français et internationaux : ABC News, The Guardian, Paris Match, AFP, Mediapart, StreetPress, Loopsider et France Télévisions.\n\nFondateur et directeur de rédaction — MIL\n2023 – 2026\n\nCréation et développement d’un média indépendant consacré à l’information lycéenne. Coordination d’une rédaction de 14 personnes et supervision de productions journalistiques en photographie, vidéo, podcast et presse écrite.\n\nDirection d’une enquête de trois ans consacrée aux organisations de représentants lycéens.\n\nRéalisateur vidéo — Projets indépendants\n2025 – Présent\n\nRéalisation de vidéos et d’aftermovies dans les univers du rap et de la musique électronique. Captation et mise en images de performances artistiques.",
   "distinctions": "Médiatiks 2025 — Prix Média innovant et engagé \nMédiatiks 2024 — Prix Coup de cœur du jury\nEloquentia 2023 — Meilleur orateur de promotion",
   "skills": "Reportage de terrain\nPhotographie documentaire\nRéalisation vidéo\nCaptation\nInterview\nEnquête journalistique\nMontage vidéo\nDirection de rédaction\nRéseaux sociaux\nProduction de contenus multimédias",
   "additionalProjects": "Conception et réalisation de deux expositions photographiques au lycée.",
@@ -19,27 +20,27 @@
       "slug": "mobilisations-lyceennes",
       "title": "Mobilisations lycéennes",
       "client": "Reportage indépendant",
-      "category": "Documentaire · Photojournalisme",
+      "category": "Documentary · Photojournalism",
       "type": "Reportage au long cours",
-      "year": "2023–2026",
-      "status": "En cours",
+      "year": "2026",
+      "status": "",
       "description": "Depuis plusieurs années, je documente les mobilisations lycéennes, leurs formes d’organisation, leurs revendications et leur dimension collective. Un travail de terrain qui suit les manifestations, les blocus et les prises de parole d’une jeunesse en mouvement.",
-      "credits": "Photographie et réalisation — Hippolyte Mias",
+      "credits": "Photographies, réalisation, vente — Hippolyte Mias",
       "media": "",
-      "poster": ""
+      "poster": "assets/images/Capture d’écran 2026-11-26 à 17.41.04.jpg"
     },
     {
       "slug": "mil",
       "title": "MIL",
       "client": "Média indépendant lycéen",
-      "category": "Documentaire · Journalisme",
-      "type": "Enquêtes et reportages",
+      "category": "Journalism",
+      "type": "Articles et reportages",
       "year": "2023–2026",
-      "status": "Archives",
+      "status": "Archive",
       "description": "Fondé en 2023, MIL est un média indépendant lycéen. Pendant trois ans, une équipe de 14 personnes a produit articles, enquêtes, reportages photographiques, vidéos et podcasts, dont une enquête au long cours sur les représentants lycéens.",
       "credits": "Fondateur et président — Hippolyte Mias",
       "media": "",
-      "poster": ""
+      "poster": "assets/images/logo_mil.jpg"
     }
   ],
   "gallery": [
@@ -47,6 +48,5 @@
       "src": "",
       "alt": ""
     }
-  ],
-  "favicon": "assets/favicon.svg"
+  ]
 }
