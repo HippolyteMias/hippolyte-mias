@@ -114,3 +114,16 @@ button{font:inherit}
 
 /* Keep every project text visible in the left column */
 .home-project-description{display:block}
+
+/* Profil : liens sociaux en pied de page, séparés du texte */
+.profile-page{max-width:1100px;margin:0 auto}
+.profile-links{display:flex;align-items:center;gap:28px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:58px;padding:22px 0 8px}
+.profile-links a{display:flex;align-items:center;gap:9px;color:#888;font-size:12px;transition:color .2s}
+.profile-links a:hover{color:#fff}
+.brand-icon{width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #555;border-radius:5px;color:#ddd;font-size:12px;font-weight:600;line-height:1}
+.brand-icon.youtube{font-size:10px;border-radius:6px}
+.brand-icon.linkedin{font-family:Arial,sans-serif;font-size:11px}
+.brand-icon.vimeo{font-size:16px;font-style:italic}
+.brand-icon.mail{border:0;font-size:17px}
+.cv-download{margin-top:28px!important;font-size:13px!important}
+.cv-download a{text-decoration:underline;text-underline-offset:4px;color:#ddd}
