@@ -216,3 +216,19 @@ button{font:inherit}
  .footer{align-items:flex-start;gap:12px 20px;flex-wrap:wrap}
  .footer-availability{margin-left:0;width:100%;order:3}
 }
+
+
+/* Corrections finales : pied de page, navigation et aperçu au survol */
+.site-header nav,
+.site-header nav a,
+.site-header nav a:visited,
+.site-header nav a:hover,
+.site-header nav a.active{ text-transform:none!important; font-variant:normal!important; }
+.site-header nav a{font-size:13px!important;letter-spacing:0!important}
+.footer{position:relative!important;inset:auto!important;bottom:auto!important;right:auto!important;left:auto!important;transform:none!important}
+.footer-availability{position:static!important;display:inline-block!important;inset:auto!important;float:none!important;margin-left:auto!important;width:auto!important;order:initial!important;white-space:nowrap}
+.home-layout .availability{display:none!important}
+.home-preview img{display:block;opacity:0;visibility:hidden;transition:opacity .45s ease!important}
+.home-preview img[hidden]{display:none!important}
+.home-preview img.visible{opacity:1!important;visibility:visible!important}
+@media(max-width:700px){.footer-availability{margin-left:0!important;width:auto!important;order:initial!important}}
