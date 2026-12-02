@@ -43,7 +43,7 @@
     const list=data.projects.map((p,i)=>'<button type="button" class="item '+(selected===i?'chosen':'')+'" data-select-project="'+i+'"><span>'+esc(p.title||'Sans titre')+'</span><small>'+esc(p.year||'')+'</small></button>').join('');
     const p=data.projects[selected];
     const form=p?'<div class="edit-form"><h2>Modifier le projet</h2>'+field('title','Titre',p.title)+field('slug','Identifiant URL (slug)',p.slug)+field('client','Client / contexte',p.client)+field('category','Catégorie',p.category)+field('type','Type de projet',p.type)+field('year','Année',p.year)+field('status','Statut',p.status)+field('poster','Image de couverture',p.poster,false,'Exemple : assets/images/manifestation.jpg')+field('media','Lien vidéo (facultatif)',p.media)+field('description','Description',p.description,true)+field('credits','Crédits',p.credits,true)+
-      (p.poster?'<div class="preview"><img src="'+esc(p.poster)+'" alt="Aperçu de la couverture" onerror="this.parentNode.classList.add(\\'broken\\')"><small>Aperçu de la couverture</small></div>':'')+
+      (p.poster?'<div class="preview"><img src="'+esc(p.poster)+'" alt="Aperçu de la couverture"><small>Aperçu de la couverture</small></div>':'')+
       '<button type="button" class="danger" data-delete-project="'+selected+'">Supprimer ce projet</button></div>':'<p class="empty">Aucun projet sélectionné.</p>';
     return '<h1>Projets</h1><p class="intro">Sélectionne un projet à gauche pour modifier tous ses champs. Les changements sont enregistrés automatiquement dans ton brouillon local.</p><div class="split"><div class="item-list">'+list+'<button type="button" class="add" data-add-project>+ Ajouter un projet</button></div>'+form+'</div>';
   }
