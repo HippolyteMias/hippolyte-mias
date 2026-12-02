@@ -24,7 +24,7 @@
     } catch(e) { root.innerHTML='<p class="error">Impossible de charger content.json : '+esc(e.message)+'</p>'; }
   }
   function persist(){ if(!data)return; localStorage.setItem(KEY,JSON.stringify(data)); dirty=true; say('Brouillon enregistré automatiquement sur cet appareil.'); }
-  function field(key,label,value,large=false,help=''){
+  function imagePicker(key,label,value,kind,help=''){\n    const preview=value?'<img src="'+esc(value)+'" alt="">':'<span>Aucune image sélectionnée</span>';\n    return '<div class="image-picker"><div class="image-picker-preview">'+preview+'</div><div class="image-picker-controls"><label class="field"><span>'+label+'</span><input type="file" accept="image/*" data-image-key="'+key+'" data-image-kind="'+kind+'"><small>'+help+'</small></label>'+(value?'<button type="button" data-clear-image="'+key+'" data-image-kind="'+kind+'">Retirer l’image</button>':'')+'</div></div>';\n  }\n  function field(key,label,value,large=false,help=''){
     return '<label class="field"><span>'+label+'</span>'+(large?'<textarea data-key="'+key+'">'+esc(value)+'</textarea>':'<input data-key="'+key+'" value="'+esc(value)+'">')+(help?'<small>'+help+'</small>':'')+'</label>';
   }
   function nav(){
@@ -36,14 +36,14 @@
   }
   function profile(){
     return '<h1>Profil</h1><p class="intro">Ces informations alimentent la page About et les liens du portfolio.</p>'+
-      field('name','Nom',data.name)+field('portrait','Photo de profil',data.portrait,false,'Chemin vers ton portrait. Exemple : assets/portrait.jpg')+field('favicon','Icône du site (favicon)',data.favicon,false,'Chemin vers une image carrée ou un fichier .svg, .png ou .ico. Exemple : assets/mon-icone.png.')+field('role','Fonction',data.role)+field('location','Localisation',data.location)+field('email','E-mail',data.email)+
+      field('name','Nom',data.name)+imagePicker('portrait','Photo de profil',data.portrait,'profile','Choisis une photo sur ton ordinateur. Elle sera intégrée au contenu exporté. Image verticale recommandée.')+imagePicker('favicon','Icône du site (favicon)',data.favicon,'favicon','Choisis une image carrée depuis ton ordinateur. PNG, JPG, SVG ou ICO.')+field('role','Fonction',data.role)+field('location','Localisation',data.location)+field('email','E-mail',data.email)+
       field('instagram','Lien Instagram',data.instagram)+field('youtube','Lien YouTube',data.youtube)+field('linkedin','Lien LinkedIn',data.linkedin,false,'URL complète de ton profil LinkedIn.')+field('vimeo','Lien Vimeo',data.vimeo,false,'URL complète de ton profil Vimeo.')+field('bio','Biographie',data.bio,true)+
       field('education','Formation',data.education,true)+field('experience','Expérience',data.experience,true)+field('distinctions','Prix et distinctions',data.distinctions,true,'Une distinction par ligne.')+field('skills','Compétences',data.skills,true,'Une compétence par ligne.')+field('additionalProjects','Projets complémentaires',data.additionalProjects,true,'Expositions, réalisations ou autres projets à faire apparaître sur la page About.');
   }
   function projects(){
     const list=data.projects.map((p,i)=>'<button type="button" class="item '+(selected===i?'chosen':'')+'" data-select-project="'+i+'"><span>'+esc(p.title||'Sans titre')+'</span><small>'+esc(p.year||'')+'</small></button>').join('');
     const p=data.projects[selected];
-    const form=p?'<div class="edit-form"><h2>Modifier le projet</h2>'+field('title','Titre',p.title)+field('slug','Identifiant URL (slug)',p.slug)+field('client','Client / contexte',p.client)+field('category','Catégorie',p.category)+field('type','Type de projet',p.type)+field('year','Année',p.year)+field('status','Statut',p.status)+field('poster','Image de couverture',p.poster,false,'Exemple : assets/images/manifestation.jpg')+field('media','Lien vidéo (facultatif)',p.media)+field('description','Description',p.description,true)+field('credits','Crédits',p.credits,true)+
+    const form=p?'<div class="edit-form"><h2>Modifier le projet</h2>'+field('title','Titre',p.title)+field('slug','Identifiant URL (slug)',p.slug)+field('client','Client / contexte',p.client)+field('category','Catégorie',p.category)+field('type','Type de projet',p.type)+field('year','Année',p.year)+field('status','Statut',p.status)+imagePicker('poster','Image de couverture',p.poster,'project','Sélectionne directement une image depuis ton ordinateur. Elle sera intégrée au fichier content.json exporté.')+field('media','Lien vidéo (facultatif)',p.media)+field('description','Description',p.description,true)+field('credits','Crédits',p.credits,true)+
       (p.poster?'<div class="preview"><img src="'+esc(p.poster)+'" alt="Aperçu de la couverture"><small>Aperçu de la couverture</small></div>':'')+
       '<button type="button" class="danger" data-delete-project="'+selected+'">Supprimer ce projet</button></div>':'<p class="empty">Aucun projet sélectionné.</p>';
     return '<h1>Projets</h1><p class="intro">Sélectionne un projet à gauche pour modifier tous ses champs. Les changements sont enregistrés automatiquement dans ton brouillon local.</p><div class="split"><div class="item-list">'+list+'<button type="button" class="add" data-add-project>+ Ajouter un projet</button></div>'+form+'</div>';
@@ -78,7 +78,7 @@
     if(b.dataset.selectProject!==undefined){selected=Number(b.dataset.selectProject);render();return;}
     if(b.hasAttribute('data-add-project')){data.projects.push(blankProject());selected=data.projects.length-1;persist();render();return;}
     if(b.dataset.deleteProject!==undefined){if(confirm('Supprimer ce projet ?')){data.projects.splice(Number(b.dataset.deleteProject),1);selected=Math.max(0,Math.min(selected,data.projects.length-1));persist();render();}return;}
-    if(b.hasAttribute('data-add-photo')){data.gallery.push({src:'',alt:''});persist();render();return;}
+    if(b.hasAttribute('data-add-photo')){data.gallery.push({src:'',alt:''});persist();render();return;}\n    if(b.dataset.clearImage){const k=b.dataset.clearImage,kind=b.dataset.imageKind;if(kind==='profile'||kind==='favicon')data[k]='';else if(kind==='project'&&data.projects[selected])data.projects[selected][k]='';else if(kind==='gallery'){const card=b.closest('.photo-edit');const i=[...root.querySelectorAll('.photo-edit')].indexOf(card);if(i>=0)data.gallery[i][k]='';}persist();render();return;}
     if(b.dataset.deletePhoto!==undefined){if(confirm('Supprimer cette photographie ?')){data.gallery.splice(Number(b.dataset.deletePhoto),1);persist();render();}return;}
     if(b.hasAttribute('data-download-cv')){const saved=localStorage.getItem(CV_KEY);if(!saved){say('Aucun PDF sélectionné.');return;}const a=document.createElement('a');a.href=saved;a.download='cv.pdf';a.click();say('CV téléchargé sous cv.pdf.');return;}
     if(b.hasAttribute('data-remove-cv')){localStorage.removeItem(CV_KEY);render();say('Copie locale du CV retirée.');return;}
