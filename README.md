@@ -14,3 +14,6 @@ Le site est déployé sur GitHub Pages avec GitHub Actions depuis la branche `ma
 - `assets/js/main.js` : navigation mobile
 
 Les images actuelles sont des visuels temporaires de maquette. Elles doivent être remplacées par les photographies et photogrammes originaux d'Hippolyte avant diffusion professionnelle.
+
+
+Dernière mise à jour : déclenchement du déploiement GitHub Pages.
