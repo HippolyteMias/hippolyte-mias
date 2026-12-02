@@ -111,3 +111,6 @@ button{font:inherit}
  .home-preview-wrap{position:relative;top:auto;grid-row:1;height:52vh;min-height:270px;margin:0 0 10px}
  .home-preview:before{background:linear-gradient(90deg,rgba(0,0,0,.3),transparent 55%),linear-gradient(0deg,rgba(0,0,0,.35),transparent 35%)}
 }
+
+/* Keep every project text visible in the left column */
+.home-project-description{display:block}
