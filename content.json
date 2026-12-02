@@ -1,0 +1,79 @@
+{
+  "name": "Hippolyte Mias",
+  "role": "Reporter · Photographe · Réalisateur documentaire",
+  "location": "Paris, France",
+  "email": "hippolytemias@gmail.com",
+  "instagram": "https://www.instagram.com/hippo.reporter/",
+  "youtube": "https://www.youtube.com/@hippo.reporter",
+  "bio": "Reporter, photographe et réalisateur documentaire basé à Paris. Mon travail s'intéresse aux mobilisations sociales et politiques, aux jeunesses et aux récits de celles et ceux qui font l'actualité. Je développe des reportages photographiques et des projets documentaires au long cours.",
+  "education": "EICAR Paris — BTS Métiers de l’audiovisuel, option métiers de l’image.",
+  "experience": "Photographe pigiste — StreetPress (2026–)\nReportages photographiques sur les manifestations et l’actualité politique.\n\nFondateur et président — MIL (2023–2026)\nMédia indépendant lycéen. Direction d’une équipe de 14 personnes, enquêtes, reportages photo, vidéos et podcasts.",
+  "projects": [
+    {
+      "slug": "mobilisations-lyceennes",
+      "title": "Mobilisations lycéennes",
+      "client": "Reportage indépendant",
+      "category": "Documentary · Photojournalism",
+      "type": "Reportage au long cours",
+      "year": "2023–2026",
+      "status": "Ongoing",
+      "description": "Depuis plusieurs années, je documente les mobilisations lycéennes, leurs formes d’organisation, leurs revendications et leur dimension collective. Un travail de terrain qui suit les manifestations, les blocus et les prises de parole d’une jeunesse en mouvement.",
+      "credits": "Photographie et réalisation — Hippolyte Mias",
+      "media": "",
+      "poster": ""
+    },
+    {
+      "slug": "mil",
+      "title": "MIL",
+      "client": "Média indépendant lycéen",
+      "category": "Documentary · Journalism",
+      "type": "Enquêtes et reportages",
+      "year": "2023–2026",
+      "status": "Archive",
+      "description": "Fondé en 2023, MIL est un média indépendant lycéen. Pendant trois ans, une équipe de 14 personnes a produit articles, enquêtes, reportages photographiques, vidéos et podcasts, dont une enquête au long cours sur les représentants lycéens.",
+      "credits": "Fondateur et président — Hippolyte Mias",
+      "media": "",
+      "poster": ""
+    },
+    {
+      "slug": "pourquoi-militer",
+      "title": "Pourquoi les gens militent aujourd’hui ?",
+      "client": "Projet documentaire indépendant",
+      "category": "Documentary",
+      "type": "Documentaire en développement",
+      "year": "2026–",
+      "status": "In development",
+      "description": "Pourquoi les gens militent aujourd’hui en France ? À travers des portraits, des entretiens et des reportages de terrain, ce documentaire cherche à comprendre les raisons de l’engagement, les trajectoires militantes et ce qui pousse à agir collectivement.",
+      "credits": "Écriture et réalisation — Hippolyte Mias",
+      "media": "",
+      "poster": ""
+    },
+    {
+      "slug": "streetpress",
+      "title": "StreetPress",
+      "client": "StreetPress",
+      "category": "Photojournalism",
+      "type": "Reportage photographique",
+      "year": "2026–",
+      "status": "Ongoing",
+      "description": "Reportages photographiques pour StreetPress, autour des manifestations et de l’actualité politique.",
+      "credits": "Photographie — Hippolyte Mias",
+      "media": "",
+      "poster": ""
+    },
+    {
+      "slug": "reportages",
+      "title": "Reportages",
+      "client": "Travaux indépendants",
+      "category": "Photojournalism · Documentary",
+      "type": "Sélection de reportages",
+      "year": "2023–",
+      "status": "Ongoing",
+      "description": "Une sélection de travaux photographiques et audiovisuels réalisés sur le terrain.",
+      "credits": "Photographie et réalisation — Hippolyte Mias",
+      "media": "",
+      "poster": ""
+    }
+  ],
+  "gallery": []
+}
