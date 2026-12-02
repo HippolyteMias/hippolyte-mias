@@ -1,13 +1,19 @@
 {
   "name": "Hippolyte Mias",
-  "role": "Reporter · Photographe · Réalisateur documentaire",
+  "role": "Journaliste multimédia · Reporter · Réalisateur",
   "location": "Paris, France",
   "email": "hippolytemias@gmail.com",
   "instagram": "https://www.instagram.com/hippo.reporter/",
   "youtube": "https://www.youtube.com/@hippo.reporter",
-  "bio": "Reporter, photographe et réalisateur documentaire basé à Paris. Mon travail s'intéresse aux mobilisations sociales et politiques, aux jeunesses et aux récits de celles et ceux qui font l'actualité. Je développe des reportages photographiques et des projets documentaires au long cours.",
-  "education": "EICAR Paris — BTS Métiers de l’audiovisuel, option métiers de l’image.",
-  "experience": "Photographe pigiste — StreetPress (2026–)\nReportages photographiques sur les manifestations et l’actualité politique.\n\nFondateur et président — MIL (2023–2026)\nMédia indépendant lycéen. Direction d’une équipe de 14 personnes, enquêtes, reportages photo, vidéos et podcasts.",
+  "linkedin": "www.linkedin.com/in/hippolyte-mias-55a9b9423",
+  "vimeo": "https://vimeo.com/user266521200",
+  "bio": "Journaliste multimédia, reporter et réalisateur indépendant basé à Paris, je documente l’actualité sociale et politique à travers la photographie et la vidéo.\n\nMon travail s’intéresse particulièrement aux mobilisations collectives, aux mouvements de jeunesse et aux luttes sociales. Je privilégie le reportage de terrain, la rencontre et le témoignage pour raconter les événements au plus près de celles et ceux qui les vivent.\n\nEn parallèle de mon activité de reporter, je développe des projets documentaires et audiovisuels, de la réalisation de performances artistiques aux enquêtes de long cours en passants par les portraits intimistes.\n\nJe suis actuellement étudiant en BTS Audiovisuel, option Métiers de l’image, à l’EICAR Paris.",
+  "education": "**EICAR — Paris**\nBTS Audiovisuel, option Métiers de l’image\nFormation en cours\n\n**Lycée Fénelon — Paris**\nBaccalauréat général",
+  "experience": "**Pigiste photo — StreetPress**\n2026 – Présent\n\nCouverture photographique de manifestations, de mobilisations sociales et de l’actualité politique.\n\n**Reporter indépendant — @hippo.reporter**\nSeptembre 2026 – Présent\n\nRéalisation de reportages de terrain en photographie et en vidéo, diffusés sur les réseaux sociaux. Développement d’une audience de plus de 5 000 abonnés sur Instagram et de plus de 11 millions de vues cumulées sur TikTok et Instagram en un mois.\n\nÉchanges et collaborations professionnelles avec des journalistes de médias français et internationaux : ABC News, The Guardian, Paris Match, AFP, Mediapart, StreetPress, Loopsider et France Télévisions.\n\n**Fondateur et directeur de rédaction — MIL**\n2023 – 2026\n\nCréation et développement d’un média indépendant consacré à l’information lycéenne. Coordination d’une rédaction de 14 personnes et supervision de productions journalistiques en photographie, vidéo, podcast et presse écrite.\n\nDirection d’une enquête de trois ans consacrée aux organisations de représentants lycéens.\n\n**Réalisateur vidéo — Projets indépendants**\n2025 – Présent\n\nRéalisation de vidéos et d’aftermovies dans les univers du rap et de la musique électronique. Captation et mise en images de performances artistiques.",
+  "distinctions": "Médiatiks 2025 — Prix Média innovant et engagé \nMédiatiks 2024 — Prix Coup de cœur du jury\nEloquentia 2023 — Meilleur orateur de promotion",
+  "skills": "Reportage de terrain\nPhotographie documentaire\nRéalisation vidéo\nCaptation\nInterview\nEnquête journalistique\nMontage vidéo\nDirection de rédaction\nRéseaux sociaux\nProduction de contenus multimédias",
+  "additionalProjects": "Conception et réalisation de deux expositions photographiques au lycée.",
+  "cvUrl": "assets/cv.pdf",
   "projects": [
     {
       "slug": "mobilisations-lyceennes",
@@ -34,52 +40,12 @@
       "credits": "Fondateur et président — Hippolyte Mias",
       "media": "",
       "poster": ""
-    },
-    {
-      "slug": "pourquoi-militer",
-      "title": "Pourquoi les gens militent aujourd’hui ?",
-      "client": "Projet documentaire indépendant",
-      "category": "Documentary",
-      "type": "Documentaire en développement",
-      "year": "2026–",
-      "status": "In development",
-      "description": "Pourquoi les gens militent aujourd’hui en France ? À travers des portraits, des entretiens et des reportages de terrain, ce documentaire cherche à comprendre les raisons de l’engagement, les trajectoires militantes et ce qui pousse à agir collectivement.",
-      "credits": "Écriture et réalisation — Hippolyte Mias",
-      "media": "",
-      "poster": ""
-    },
-    {
-      "slug": "streetpress",
-      "title": "StreetPress",
-      "client": "StreetPress",
-      "category": "Photojournalism",
-      "type": "Reportage photographique",
-      "year": "2026–",
-      "status": "Ongoing",
-      "description": "Reportages photographiques pour StreetPress, autour des manifestations et de l’actualité politique.",
-      "credits": "Photographie — Hippolyte Mias",
-      "media": "",
-      "poster": ""
-    },
-    {
-      "slug": "reportages",
-      "title": "Reportages",
-      "client": "Travaux indépendants",
-      "category": "Photojournalism · Documentary",
-      "type": "Sélection de reportages",
-      "year": "2023–",
-      "status": "Ongoing",
-      "description": "Une sélection de travaux photographiques et audiovisuels réalisés sur le terrain.",
-      "credits": "Photographie et réalisation — Hippolyte Mias",
-      "media": "",
-      "poster": ""
     }
   ],
-  "gallery": [],
-  "linkedin": "",
-  "vimeo": "",
-  "distinctions": "Médiatiks 2025 — Prix Média innovant et engagé\nMédiatiks 2024 — Prix Coup de cœur du jury\nEloquentia 2023 — Meilleur orateur de promotion",
-  "skills": "Reportage de terrain\nPhotographie documentaire\nRéalisation vidéo\nCaptation\nInterview\nEnquête journalistique\nMontage vidéo\nDirection de rédaction\nRéseaux sociaux\nProduction de contenus multimédias",
-  "additionalProjects": "Conception et réalisation de deux expositions photographiques au lycée, autour de travaux documentaires et de regards photographiques personnels.",
-  "cvUrl": ""
+  "gallery": [
+    {
+      "src": "",
+      "alt": ""
+    }
+  ]
 }
