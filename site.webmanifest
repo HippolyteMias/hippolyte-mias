@@ -1,0 +1,18 @@
+{
+  "name": "Hippolyte Mias — Reporter",
+  "short_name": "Hippolyte Mias",
+  "description": "Portfolio de Hippolyte Mias — reporter, photographe et réalisateur documentaire.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "assets/my-notion-face-transparent.png",
+      "sizes": "2400x2400",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
