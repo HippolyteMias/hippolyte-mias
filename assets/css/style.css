@@ -205,3 +205,14 @@ button{font:inherit}
  .profile-intro{padding:0 0 60px!important}
  .profile-intro h1{font-size:43px!important}
 }
+
+
+/* Pied de page : disponibilité intégrée au flux, jamais flottante */
+.home-layout .availability{display:none!important;position:static!important}
+.footer{position:relative!important;display:flex;align-items:center;gap:28px;min-height:76px;padding:22px 5vw!important;border-top:1px solid #242424!important;background:#000!important}
+.footer-availability{margin-left:auto;color:#aaa;font-size:11px;letter-spacing:.025em;white-space:nowrap}
+.footer .admin-link{margin-left:0!important}
+@media(max-width:700px){
+ .footer{align-items:flex-start;gap:12px 20px;flex-wrap:wrap}
+ .footer-availability{margin-left:0;width:100%;order:3}
+}
