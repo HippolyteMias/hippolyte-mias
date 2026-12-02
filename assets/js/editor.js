@@ -36,8 +36,8 @@
   function profile(){
     return '<h1>Profil</h1><p class="intro">Ces informations alimentent la page About et les liens du portfolio.</p>'+
       field('name','Nom',data.name)+field('role','Fonction',data.role)+field('location','Localisation',data.location)+field('email','E-mail',data.email)+
-      field('instagram','Lien Instagram',data.instagram)+field('youtube','Lien YouTube',data.youtube)+field('bio','Biographie',data.bio,true)+
-      field('education','Formation',data.education,true)+field('experience','Expérience',data.experience,true);
+      field('instagram','Lien Instagram',data.instagram)+field('youtube','Lien YouTube',data.youtube)+field('linkedin','Lien LinkedIn',data.linkedin,false,'URL complète de ton profil LinkedIn.')+field('vimeo','Lien Vimeo',data.vimeo,false,'URL complète de ton profil Vimeo.')+field('bio','Biographie',data.bio,true)+
+      field('education','Formation',data.education,true)+field('experience','Expérience',data.experience,true)+field('distinctions','Prix et distinctions',data.distinctions,true,'Une distinction par ligne.')+field('skills','Compétences',data.skills,true,'Une compétence par ligne.')+field('additionalProjects','Projets complémentaires',data.additionalProjects,true,'Expositions, réalisations ou autres projets à faire apparaître sur la page About.');
   }
   function projects(){
     const list=data.projects.map((p,i)=>'<button type="button" class="item '+(selected===i?'chosen':'')+'" data-select-project="'+i+'"><span>'+esc(p.title||'Sans titre')+'</span><small>'+esc(p.year||'')+'</small></button>').join('');
