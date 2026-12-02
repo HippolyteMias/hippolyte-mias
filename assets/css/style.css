@@ -127,3 +127,27 @@ button{font:inherit}
 .brand-icon.mail{border:0;font-size:17px}
 .cv-download{margin-top:28px!important;font-size:13px!important}
 .cv-download a{text-decoration:underline;text-underline-offset:4px;color:#ddd}
+
+/* Accueil — aperçu immersif en pleine hauteur, façon plateforme de streaming */
+.home-layout{display:block;position:relative;min-height:calc(100vh - 180px)}
+.home-projects{width:min(48%,620px);position:relative;z-index:5;padding-top:20px}
+.home-preview-wrap{position:fixed;z-index:1;top:72px;right:0;width:66vw;height:calc(100vh - 72px);min-height:0;margin:0;pointer-events:none}
+.home-preview{width:100%;height:100%;background:#050505}
+.home-preview img{object-fit:cover;object-position:center;filter:contrast(1.08) saturate(.82);transform:scale(1.035)}
+.home-preview img.visible{opacity:.94;transform:scale(1)}
+.home-preview:before{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.92) 5%,rgba(0,0,0,.66) 22%,rgba(0,0,0,.18) 58%,rgba(0,0,0,.08) 100%),linear-gradient(0deg,#000 0%,rgba(0,0,0,.32) 16%,transparent 48%,rgba(0,0,0,.12) 100%)}
+.home-preview:after{opacity:.25}
+.home-preview-label{left:28px;bottom:28px}
+.home-preview-empty{z-index:1;justify-content:flex-end;align-items:flex-end;text-align:right;padding:34px 5vw 74px;color:#777}
+.home-project-row{cursor:pointer}
+.home-project-row.active h2{opacity:1}
+.home-project-row:hover h2,.home-project-row:focus-visible h2{opacity:.62}
+.home-project-description{max-width:440px}
+.home-layout .availability{z-index:6}
+@media(max-width:800px){
+ .home-layout{display:flex;flex-direction:column;min-height:0}
+ .home-projects{width:100%;padding-top:0}
+ .home-preview-wrap{position:relative;top:auto;right:auto;order:-1;width:100%;height:48vh;min-height:260px;margin:0 0 28px}
+ .home-preview:before{background:linear-gradient(0deg,#000 0%,rgba(0,0,0,.3) 24%,transparent 65%)}
+ .home-preview-empty{justify-content:center;align-items:center;text-align:center;padding:25px}
+}
