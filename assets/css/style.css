@@ -630,3 +630,74 @@ body:has(#content:not(:has(.home-layout))) #content.page{min-height:calc(100vh -
 .profile-intro .profile-links .brand-icon{width:34px!important;height:34px!important;font-size:14px!important;border-color:#777!important}
 .profile-intro .profile-contact{margin-top:24px}
 @media(max-width:700px){.profile-intro .profile-links{gap:16px 20px!important}.profile-intro .profile-links a{font-size:13px!important}}
+
+
+/* Profil — hiérarchie simplifiée et CV clairement identifiable */
+.profile-redesign{max-width:1160px!important}
+.profile-hero{display:grid;grid-template-columns:minmax(220px,32%) minmax(0,1fr);gap:clamp(34px,7vw,100px);align-items:start;padding:10px 0 64px}
+.profile-redesign .profile-portrait{width:100%;max-width:360px;aspect-ratio:4/5;margin:0;overflow:hidden;background:#101010}
+.profile-redesign .profile-portrait img{width:100%;height:100%;object-fit:cover;display:block}
+.profile-redesign .profile-intro{padding:0!important;max-width:760px!important}
+.profile-redesign .eyebrow{margin:0 0 22px;color:#777;font-size:10px;letter-spacing:.13em}
+.profile-redesign .profile-intro h1{font-size:clamp(42px,6vw,76px)!important;line-height:.98!important;letter-spacing:-.055em!important;margin:0 0 14px!important;font-weight:300!important}
+.profile-role{font-size:12px!important;letter-spacing:.08em;text-transform:uppercase;color:#ddd!important;margin:0 0 30px!important}
+.profile-redesign .profile-summary{max-width:690px!important;font-size:15px!important;line-height:1.75!important;color:#aaa!important;margin:0 0 16px!important}
+.profile-redesign .profile-contact{margin:12px 0 0;padding:0 0 5px;border-bottom:1px solid #777;font-size:12px}
+.profile-redesign .profile-links{display:flex;gap:12px 22px!important;align-items:center;flex-wrap:wrap;margin:32px 0 0!important;padding:0!important;border:0!important}
+.profile-redesign .profile-links a{display:inline-flex;align-items:center;gap:9px;color:#eee!important;font-size:13px!important}
+.profile-redesign .profile-links .brand-icon{width:30px!important;height:30px!important;border:1px solid #555!important;border-radius:50%!important;display:inline-flex;align-items:center;justify-content:center;font-size:11px!important}
+.profile-redesign .cv-download{display:inline-flex;align-items:center;gap:12px;margin:24px 0 0!important;padding:11px 15px;border:1px solid #555;color:#eee;font-size:12px;text-decoration:none;transition:background .2s,border-color .2s}
+.profile-redesign .cv-download:hover{background:#171717;border-color:#aaa}
+.profile-redesign .cv-download span{font-size:15px;line-height:1}
+.profile-redesign .profile-section{max-width:none;padding:30px 0 44px;border-top:1px solid #292929}
+.profile-redesign .profile-section h2{margin:0 0 24px;font-size:10px;letter-spacing:.13em;color:#777;text-transform:uppercase}
+.profile-experience-list{max-width:940px}
+.profile-experience{display:grid;grid-template-columns:minmax(130px,190px) minmax(0,1fr);gap:24px;padding:0 0 22px;margin:0 0 22px;border-bottom:1px solid #1d1d1d}
+.profile-exp-date{font:10px/1.6 monospace;color:#777;padding-top:4px}
+.profile-experience h3{font-size:16px;line-height:1.35;font-weight:500;margin:0 0 7px}
+.profile-experience p{font-size:13px;line-height:1.7;color:#999;margin:0;max-width:720px}
+.profile-lower{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,7vw,100px);border-top:1px solid #292929}
+.profile-lower .profile-section{border-top:0;padding-top:30px}
+.profile-education-item{display:flex;flex-direction:column;gap:5px;margin:0 0 17px;font-size:13px;line-height:1.6;color:#aaa}
+.profile-education-item strong{font-weight:500;color:#eee}
+.profile-awards{list-style:none;padding:0;margin:0}
+.profile-awards li{font-size:13px;line-height:1.6;color:#aaa;margin:0 0 12px}
+@media(max-width:760px){
+ .profile-hero{grid-template-columns:minmax(0,1fr);gap:28px;padding-top:0;padding-bottom:42px}
+ .profile-redesign .profile-portrait{width:min(100%,260px);max-width:260px;aspect-ratio:4/5}
+ .profile-redesign .profile-intro h1{font-size:clamp(40px,11vw,56px)!important}
+ .profile-role{font-size:10px!important;line-height:1.6}
+ .profile-redesign .profile-links{gap:14px 18px!important;margin-top:25px!important}
+ .profile-redesign .profile-links a{font-size:12px!important}
+ .profile-redesign .cv-download{margin-top:20px!important}
+ .profile-experience{grid-template-columns:1fr;gap:7px;padding-bottom:18px;margin-bottom:18px}
+ .profile-lower{grid-template-columns:1fr;gap:0}
+ .profile-lower .profile-section{padding:26px 0 18px}
+}
+
+/* Photographies — commandes tactiles, cadrage et navigation sans emojis */
+.still-page{padding:clamp(12px,2vw,24px) 5vw 48px!important}
+.still-viewer{max-width:1500px}
+.still-stage{height:min(72svh,820px);min-height:320px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y}
+.still-stage img{width:100%;height:100%;object-fit:contain}
+.still-arrow{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:46px;height:46px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28);border-radius:50%;background:rgba(0,0,0,.48);backdrop-filter:blur(8px);color:#fff;font:300 31px/1 Arial,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.still-arrow:hover{background:rgba(30,30,30,.9);border-color:#aaa}
+.still-prev{left:14px}.still-next{right:14px}
+.still-caption{margin-top:14px;align-items:center}
+.still-controls button{font-size:11px;padding:7px 0}
+.still-thumbs{grid-template-columns:repeat(8,minmax(0,1fr));gap:8px}
+.still-thumbs button{min-width:0}
+@media(max-width:700px){
+ .still-page{padding:10px 4vw 30px!important}
+ .still-viewer{width:100%}
+ .still-stage{height:clamp(300px,62svh,620px);min-height:300px;margin:0 -1vw;width:calc(100% + 2vw)}
+ .still-stage img{width:100%;height:100%;object-fit:contain}
+ .still-arrow{width:40px;height:40px;font-size:28px;background:rgba(0,0,0,.58)}
+ .still-prev{left:8px}.still-next{right:8px}
+ .still-caption{flex-direction:row!important;align-items:center!important;justify-content:space-between!important;gap:12px;margin-top:12px}
+ .still-count{font-size:11px}
+ .still-controls{margin-left:auto}
+ .still-controls button{font-size:10px;padding:8px 0}
+ .still-thumbs{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:16px}
+ .still-thumbs button{aspect-ratio:4/3}
+}
