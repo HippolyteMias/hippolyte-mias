@@ -619,3 +619,14 @@ body:has(#content:not(:has(.home-layout))) #content.page{min-height:calc(100vh -
   .home-project-description{font-size:12px!important;line-height:1.65!important}
   .home-hint{margin-top:24px!important;padding-top:0!important}
 }
+
+
+/* Accueil : miniature visible dès le chargement, sans texte d'instruction */
+.home-hint{display:none!important}
+.home-preview .preview-layer:first-child{opacity:1}
+/* À propos : réseaux sociaux visibles immédiatement et mis en avant */
+.profile-intro .profile-links{border-top:0!important;margin:28px 0 0!important;padding:0!important;gap:14px 26px!important}
+.profile-intro .profile-links a{font-size:14px!important;color:#eee!important}
+.profile-intro .profile-links .brand-icon{width:34px!important;height:34px!important;font-size:14px!important;border-color:#777!important}
+.profile-intro .profile-contact{margin-top:24px}
+@media(max-width:700px){.profile-intro .profile-links{gap:16px 20px!important}.profile-intro .profile-links a{font-size:13px!important}}
