@@ -799,3 +799,68 @@ body:has(#content:not(:has(.home-layout))) #content.page{min-height:calc(100vh -
  .still-thumbs button{aspect-ratio:1/1!important}
  .still-thumbs img{object-fit:cover!important}
 }
+
+
+/* SHOWREEL — accueil immersif */
+#content.page:has(.showreel-hero){padding:0 0 90px!important}
+.showreel-hero{
+  position:relative;isolation:isolate;width:100%;height:calc(100svh - 76px);
+  min-height:560px;max-height:980px;overflow:hidden;background:#050505;color:#fff;
+}
+.showreel-video{position:absolute;inset:0;z-index:-3;overflow:hidden;background:#080808}
+.showreel-video iframe{
+  position:absolute;top:50%;left:50%;width:100%;height:100%;
+  min-width:177.78vh;min-height:56.25vw;
+  transform:translate(-50%,-50%);border:0;pointer-events:none;
+}
+.showreel-shade{
+  position:absolute;inset:0;z-index:-2;
+  background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.53) 36%,rgba(0,0,0,.12) 76%,rgba(0,0,0,.22) 100%),
+             linear-gradient(0deg,rgba(0,0,0,.68) 0%,transparent 42%,rgba(0,0,0,.18) 100%);
+}
+.showreel-content{
+  position:absolute;left:8vw;top:50%;transform:translateY(-42%);
+  width:min(760px,82vw);z-index:2;
+}
+.showreel-kicker{font-size:10px;letter-spacing:.19em;color:#d0d0d0;margin:0 0 27px}
+.showreel-kicker span,.showreel-role span{padding:0 7px;color:#777}
+.showreel-content h1{
+  margin:0;color:#fff;font-size:clamp(48px,8.2vw,112px);font-weight:300;
+  line-height:.94;letter-spacing:-.065em;text-wrap:balance;
+}
+.showreel-role{margin:27px 0 0;color:#d0d0d0;font-size:11px;letter-spacing:.15em}
+.showreel-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap;margin-top:42px}
+.showreel-cta{
+  display:inline-flex;align-items:center;gap:24px;padding:14px 18px;
+  border:1px solid rgba(255,255,255,.72);background:rgba(0,0,0,.18);
+  color:#fff;font-size:11px;letter-spacing:.07em;text-transform:uppercase;
+  transition:background .2s,border-color .2s;
+}
+.showreel-cta:hover{background:#fff;color:#000;border-color:#fff}
+.showreel-cta span{font-size:16px;line-height:10px}
+.showreel-youtube{font-size:11px;letter-spacing:.04em;color:#ddd;border-bottom:1px solid #777;padding-bottom:4px}
+.showreel-youtube:hover{color:#fff;border-color:#fff}
+.showreel-scroll{
+  position:absolute;right:5vw;bottom:30px;color:#aaa;font-size:9px;
+  letter-spacing:.18em;writing-mode:vertical-rl;
+}
+#home-projects{scroll-margin-top:76px}
+@media(max-width:800px){
+  #content.page:has(.showreel-hero){padding:0 0 56px!important}
+  .showreel-hero{height:calc(88svh - 66px);min-height:560px;max-height:820px}
+  .showreel-video iframe{min-width:220vh;min-height:56.25vw}
+  .showreel-shade{
+    background:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.15)),
+               linear-gradient(0deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.2) 58%,rgba(0,0,0,.22) 100%);
+  }
+  .showreel-content{left:6vw;top:auto;bottom:13%;transform:none;width:88vw}
+  .showreel-kicker{font-size:9px;letter-spacing:.14em;margin-bottom:22px}
+  .showreel-content h1{font-size:clamp(47px,12vw,76px)}
+  .showreel-role{font-size:9px;letter-spacing:.11em;line-height:1.7;margin-top:20px}
+  .showreel-actions{gap:17px;margin-top:30px;align-items:flex-start;flex-direction:column}
+  .showreel-cta{padding:13px 15px}
+  .showreel-scroll{right:5vw;bottom:22px;font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .showreel-cta{transition:none}
+}
